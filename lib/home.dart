@@ -22,7 +22,7 @@ class _HomeState extends State<Home> {
     return Scaffold(
      
       bottomNavigationBar: BottomNavigationBar(
-          selectedItemColor: Colors.black12,
+          selectedItemColor: Colors.white,
           unselectedItemColor: Colors.grey,
           showUnselectedLabels: true,
           currentIndex: index,
@@ -32,13 +32,13 @@ class _HomeState extends State<Home> {
             });
           },
           items: const [
-            BottomNavigationBarItem(icon: Icon(Icons.update), label: "Updates"),
-            BottomNavigationBarItem(icon: Icon(Icons.call), label: "calls"),
+            BottomNavigationBarItem(icon: Icon(Icons.update), label: "Updates",backgroundColor: Colors.black),
+            BottomNavigationBarItem(icon: Icon(Icons.call), label: "calls",backgroundColor: Colors.black),
             BottomNavigationBarItem(
-                icon: Icon(Icons.people), label: "communities"),
-            BottomNavigationBarItem(icon: Icon(Icons.chat), label: "chats"),
+                icon: Icon(Icons.people), label: "communities",backgroundColor: Colors.black),
+            BottomNavigationBarItem(icon: Icon(Icons.chat), label: "chats",backgroundColor: Colors.black),
             BottomNavigationBarItem(
-                icon: Icon(Icons.settings), label: "settings")
+                icon: Icon(Icons.settings), label: "settings",backgroundColor: Colors.black)
           ]),
           body: screen[index],
     );
